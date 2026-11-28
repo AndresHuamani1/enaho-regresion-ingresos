@@ -2,7 +2,7 @@
 
 Proyecto 1 (Regresión) del curso **Machine Learning en producción - Despliegue web** (ENEI - INEI).
 
-**App web:** _(enlace de Streamlit Cloud)_
+**App web:** https://enaho-ingreso-laboral.streamlit.app
 
 ## Contexto
 Con los microdatos de la **Encuesta Nacional de Hogares (ENAHO) 2024**, módulo 500 *Empleo e Ingresos*, se estima el
