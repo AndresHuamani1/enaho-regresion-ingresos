@@ -14,7 +14,7 @@ import pandas as pd
 import streamlit as st
 
 CARPETA = Path(__file__).parent
-AUTORES = "Integrantes del grupo"          # <-- Colocar aquí los nombres del grupo
+AUTORES = "ANDRES WAGNER HUAMANI BLAS"
 
 st.set_page_config(page_title="Ingreso laboral - ENAHO 2024", page_icon="💼", layout="wide")
 
@@ -60,7 +60,7 @@ st.markdown(
     "Modelo de **regresión** entrenado con microdatos de la **ENAHO 2024 (INEI)**, módulo "
     "*Empleo e Ingresos*. Completa las características del trabajador en la **barra lateral** "
     "y presiona **Predecir**.")
-st.caption(f"Autores: {AUTORES} · Curso Machine Learning en Producción - Despliegue web (ENEI)")
+st.caption(f"Autor: {AUTORES} · Curso Machine Learning en Producción - Despliegue web (ENEI)")
 
 # 05 ----------------------------- Formulario en la barra lateral ----------------------------
 with st.sidebar.form("formulario"):

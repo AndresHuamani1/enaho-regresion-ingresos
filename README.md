@@ -2,6 +2,7 @@
 
 Proyecto 1 (Regresión) del curso **Machine Learning en producción - Despliegue web** (ENEI - INEI).
 
+**Autor:** ANDRES WAGNER HUAMANI BLAS  
 **App web:** https://enaho-ingreso-laboral.streamlit.app
 
 ## Contexto
