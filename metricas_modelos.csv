@@ -1,0 +1,5 @@
+Modelo,Conjunto,RMSE,MAE,MAPE,R2
+Random Forest,Train,761.5844,511.1277,0.8373,0.5552
+Random Forest,Test,802.7115,539.2035,0.8798,0.5076
+Gradient Boosting,Train,751.4296,506.1223,0.8194,0.567
+Gradient Boosting,Test,796.7641,535.6434,0.8515,0.5149

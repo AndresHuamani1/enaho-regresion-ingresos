@@ -1,0 +1,4 @@
+edad,horas_semanales,sexo,nivel_educativo,area,region,categoria_ocupacional,tamano_empresa,sector,ingreso_predicho
+35,48,Hombre,Superior universitaria,Urbano,Lima Metropolitana,Empleado,Más de 500,"Adm. pública, educación y salud",3314.96
+42,40,Mujer,Secundaria,Urbano,Costa Norte,Independiente,Hasta 20 personas,Comercio,854.2
+50,35,Hombre,Primaria,Rural,Sierra Sur,Independiente,Hasta 20 personas,Agropecuario y pesca,762.55
